@@ -17,8 +17,8 @@ API de gestão financeira pessoal — meu projeto mais completo e ativo.
 - Java 17, Spring Boot 3.3, Clean Architecture e DDD
 - RabbitMQ para processamento assíncrono de extratos CSV, Redis, Hibernate Envers, ArchUnit
 - Autenticação JWT com cookie HttpOnly, PostgreSQL, Flyway, Docker
-- Frontend em Next.js 14
-- **95,2% de cobertura de testes** no backend (JaCoCo)
+- Frontend em Next.js 16
+- **98% de cobertura de instruções (99,2% de linhas)** no backend (JaCoCo)
 
 ### [OrderFlow](https://github.com/njansh/OrderFlow)
 
